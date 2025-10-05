@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARAGON - Handcrafted Candle Bouquets & Gourmet Treats</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40">
+                                <path d="M20 35 C 10 35, 5 30, 5 20 C 5 10, 10 5, 20 5 C 30 5, 35 10, 35 20 C 35 30, 30 35, 20 35 Z" fill="none" stroke="currentColor" stroke-width="0.5" stroke-dasharray="1 2"/>
+                                <text x="20" y="27" font-family="Playfair Display" font-size="16" fill="currentColor" text-anchor="middle" font-weight="600">TP</text>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="brand-name">PARAGON</span>
+                            <span class="brand-tagline">Handcrafted Elegance</span>
+                        </div>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#products" class="nav-link">Products</a></li>
+                        <li><a href="#categories" class="nav-link">Categories</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <svg width="80" height="80" viewBox="0 0 80 80">
+                        <g class="sparkle-container">
+                            <circle cx="40" cy="30" r="1.5" fill="currentColor" opacity="0.8">
+                                <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+                            </circle>
+                            <circle cx="35" cy="25" r="1" fill="currentColor" opacity="0.6">
+                                <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.5s" repeatCount="indefinite"/>
+                            </circle>
+                            <circle cx="45" cy="25" r="1" fill="currentColor" opacity="0.6">
+                                <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.2s" repeatCount="indefinite"/>
+                            </circle>
+                            <circle cx="32" cy="32" r="0.8" fill="currentColor" opacity="0.5">
+                                <animate attributeName="opacity" values="0.2;0.9;0.2" dur="1.8s" repeatCount="indefinite"/>
+                            </circle>
+                            <circle cx="48" cy="32" r="0.8" fill="currentColor" opacity="0.5">
+                                <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.3s" repeatCount="indefinite"/>
+                            </circle>
+                        </g>
+                        <path d="M 25 35 Q 25 25, 32 20 Q 40 15, 48 20 Q 55 25, 55 35 Q 55 45, 40 55 Q 25 45, 25 35 Z" 
+                              fill="none" 
+                              stroke="currentColor" 
+                              stroke-width="1" 
+                              stroke-dasharray="2 3"
+                              opacity="0.7"/>
+                        <text x="40" y="72" font-family="Playfair Display" font-size="24" fill="currentColor" text-anchor="middle" font-weight="700">TP</text>
+                    </svg>
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-subtitle">Welcome to</span>
+                    <span class="hero-brand">PARAGON</span>
+                </h1>
+                <p class="hero-description">
+                    Handcrafted candle bouquets paired with gourmet treats<br>
+                    for unforgettable gifting moments
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Explore Collection</a>
+                    <a href="#categories" class="btn btn-secondary">View Categories</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="featured" class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Collection</h2>
+                <p class="section-subtitle">Discover our most cherished creations</p>
+            </div>
+            <div id="featured-products" class="products-grid">
+                <!-- Featured products will be loaded here dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Collections</h2>
+                <p class="section-subtitle">Explore our curated categories</p>
+            </div>
+            <div id="categories-container" class="categories-grid">
+                <!-- Categories will be loaded here dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- All Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">All Products</h2>
+                <p class="section-subtitle">Browse our complete collection</p>
+            </div>
+            
+            <!-- Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">All Products</button>
+                <button class="filter-tab" data-category="Candle Bouquets">Candle Bouquets</button>
+                <button class="filter-tab" data-category="Edible Gift Boxes">Edible Gift Boxes</button>
+                <button class="filter-tab" data-category="Self-Care Kits">Self-Care Kits</button>
+                <button class="filter-tab" data-category="Personalized Gifts">Personalized Gifts</button>
+            </div>
+            
+            <div id="all-products" class="products-grid">
+                <!-- All products will be loaded here dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About PARAGON</h2>
+                    <p>At PARAGON, we believe in the art of thoughtful gifting. Each piece in our collection is carefully crafted to create memorable moments and lasting impressions.</p>
+                    <p>Our handcrafted candle bouquets are paired with premium gourmet treats, creating the perfect harmony of elegance and indulgence.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">✨</div>
+                            <h3>Handcrafted Quality</h3>
+                            <p>Each item is carefully selected and arranged with attention to detail</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🎁</div>
+                            <h3>Premium Gifting</h3>
+                            <p>Luxury packaging and presentation for unforgettable moments</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">💝</div>
+                            <h3>Personalized Touch</h3>
+                            <p>Custom options available to make every gift unique</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo-text">
+                        <span class="brand-name">PARAGON</span>
+                        <span class="brand-tagline">Handcrafted Elegance</span>
+                    </div>
+                    <p class="footer-description">Creating unforgettable gifting experiences through handcrafted candle bouquets and gourmet treats.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>Email: Bijou@thanks-paragon.com</p>
+                    <p>Phone: (212) 62-33-567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DOAR lGHABA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
